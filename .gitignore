@@ -1,0 +1,26 @@
+# External chess engine binaries (exceeds GitHub 100MB limit)
+stockfish/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# ROS 2 colcon build artifacts
+build/
+install/
+log/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
